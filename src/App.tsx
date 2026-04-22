@@ -33,8 +33,8 @@ export default function App() {
     whatsapp: "+91 99875 04339",
     email: "arpan@aquaconnect.blue",
     website: "aquaconnect.blue/global",
-    linkedin: "https://www.linkedin.com/",
-    qrImage: "https://api.qrserver.com/v1/create-qr-code/?size=220x220&data=https://aquaconnect.blue/global",
+    linkedin: "https://www.linkedin.com/in/arpan-bhalerao/",
+    qrImage: "https://api.qrserver.com/v1/create-qr-code/?size=220x220&data=https://arpanvcard.vercel.app/",
     bio: "Chief Growth Officer at Aquaconnect.",
   };
 
